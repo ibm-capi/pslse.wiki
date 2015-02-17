@@ -1,5 +1,3 @@
-# Prerequisites
-
 It is possible to get started developing an AFU and software application to communicate with the AFU using PSLSE without any CAPI enabled hardware.  The simulation environment can be run on just about any machine with a C compiler.  Most testing has been done under various Linux distributions using gcc but you should be able to get it to work with other operating systems and compilers.
 
 ## kernel headers
