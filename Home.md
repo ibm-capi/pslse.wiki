@@ -16,3 +16,7 @@ The PSL interface provides a simple design point for hardware designers to desig
 * FPGA AFU unit
 
 The design can focus on interfacing software using the libcxl library and interfacing hardware with the PSL unit interface.  The PSL Simulation Engine (PSLSE) provides a method for interfacing an application that targets the libcxl library API and attach through a socket connection to an HDL simulator that simulates a model of the AFU logic.  The application code can be tested on POWER hardware but can also be tested on other hardware architectures as well.  The HDL simulator and application code can be run on the same machine or different machines due to the socket connection.  Using the libcxl library all the blocks in the middle of the stack shown above are abstracted away.
+
+### Using PSLSE
+
+* [[libcxl]]
