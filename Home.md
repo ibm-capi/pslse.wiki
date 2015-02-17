@@ -19,4 +19,5 @@ The design can focus on interfacing software using the libcxl library and interf
 
 ### Using PSLSE
 
+* [[Prerequisites]]
 * [[Programming with libcxl]]
