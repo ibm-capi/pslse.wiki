@@ -1,10 +1,8 @@
-It is possible to get started developing an AFU and software application to communicate with the AFU using PSLSE without any CAPI enabled hardware.  The simulation environment can be run on just about any machine with a C compiler.  Most testing has been done under various Linux distributions using gcc but you should be able to get it to work with other operating systems and compilers.
+It is possible to get started developing an AFU and software application to communicate with the AFU using PSLSE without any CAPI enabled hardware.  The simulation environment can be run on just about any Linux machine.
 
-## kernel headers
+## kernel headers for linux-3.18 or later
 
-* /usr/include/misc/cxl.h file from recent kernel-headers-3.18 or later.
-
-Only this one file is needed.  You do not need the kernel itself to run PSLSE simulation.  Although you will need the kernel when you are ready to move to hardware testing.
+You only need the header files installed.  You do not need the kernel itself to run PSLSE simulation.  Although you will need the kernel when you are ready to move to hardware testing.
 
 ## HDL simulator
 
