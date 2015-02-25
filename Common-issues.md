@@ -10,9 +10,13 @@ For some distributions it may be as simple as installing the kernel headers pack
 
 Other distributions may package the file elsewhere.  If your distribution uses RPM packages you could search for "cxl.h" [here](http://rpm.pbone.net/).
 
-***You don't have root access and can not install cxl.h into /usr/include/misc?***
+***You don't have root access and can not install kernel headers package***
 
-In this case you could download the latest kernel 3.18 or later source [here](https://www.kernel.org/pub/linux/kernel/v3.x).  Extract the tarball and take just /usr/include/misc/cxl.h and put the file in your build directory instead.  If you do this you'll have to edit libcxl.h as described below.
+In this case you could download the latest kernel 3.18 or later source [here](https://www.kernel.org/pub/linux/kernel/v3.x).  Extract the file {kernel-version}/include/uapi/misc/cxl.h from tarball and put it in your build directory instead.
+
+    tar -zxvf linux-3.18-tar.gz linux-3.18-tar.gz/include/uapi/misc/cxl.h
+
+If you do this you'll have to edit libcxl.h as described below.
 
 Change this:
 
