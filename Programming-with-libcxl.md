@@ -121,9 +121,9 @@ Non-blocking example:
 
 The AFU Problem Space Area (PSA) can be access via MMIO transactions.  The libcxl library provides abstraction functions for this access that work both in the PSLSE simulation environment as well as on hardware.  In order to access the MMIO space the cxl_mmio_map() function must be called first.  This is similar to fopen() except that it allows access to AFU PSA and not a file.  The cxl_afu_attach() function must be called before cxl_mmio_map().  The call to cxl_mmio_map() requires a flags field to be passed using one of the flags defined in libcxl.h.  These flags are used to define the endianess of the PSA in the AFU.
 
-    #define CXL_MMIO_FLAGS_AFU_BIG_ENDIAN           0x1
-    #define CXL_MMIO_FLAGS_AFU_LITTLE_ENDIAN        0x2
-    #define CXL_MMIO_FLAGS_AFU_HOST_ENDIAN          0x3
+    #define CXL_MMIO_BIG_ENDIAN           0x1
+    #define CXL_MMIO_LITTLE_ENDIAN        0x2
+    #define CXL_MMIO_HOST_ENDIAN          0x3
 
 These flags allow libcxl to handle mixed endianess between the AFU, the simulation environment and the actual hardware seemlessly.  The application programmer doesn't need to think about endianess for accessing these registers beyond this function call.
 
